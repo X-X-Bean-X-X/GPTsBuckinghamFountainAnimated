@@ -2,7 +2,9 @@
 
 Editable asset source by **X_Bean_X** for Cities: Skylines II.
 
-[Paradox Mods listing](https://mods.paradoxplaza.com/mods/164636/Any) — published version **1.0.0**.
+[Paradox Mods listing](https://mods.paradoxplaza.com/mods/164636/Any) — published version **1.829.954**.
+
+Version 1.829.954 adds park recreation, visitor attraction, citywide and local effects, and sidewalk entrances.
 
 ## Contents
 
@@ -20,7 +22,7 @@ The playable asset remains available through Paradox Mods. This source publicati
 
 ## Provenance
 
-Current public package SHA-256: `c75e279a207fa8012abf127be8d37b51a42f999ca1172d03439ed2aefec800e0`. Both the public download and its inner package passed ZIP integrity checks. Source archives were checked after creation.
+Current public package SHA-256: `000b36f485dabc3cb4a7cdad98bb521ff0a3f485a88ee0c46574d8bca2f4ac1b`. Both the public download and its inner package passed ZIP integrity checks. Source archives were checked after creation.
 
 No additional reuse license is granted by this source publication.
 

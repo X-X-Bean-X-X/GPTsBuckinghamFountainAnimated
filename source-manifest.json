@@ -1,8 +1,8 @@
 {
   "asset": "GPT's Buckingham Fountain, Animated",
   "author": "X_Bean_X",
-  "publishedVersion": "1.0.0",
-  "publishedPackageSHA256": "c75e279a207fa8012abf127be8d37b51a42f999ca1172d03439ed2aefec800e0",
+  "publishedVersion": "1.829.954",
+  "publishedPackageSHA256": "000b36f485dabc3cb4a7cdad98bb521ff0a3f485a88ee0c46574d8bca2f4ac1b",
   "authoringFiles": [
     {
       "path": "Evidence/BFIMSiteAudit20261023_v18-11fe881e5f2f419ab23a03e295612a31.json",
@@ -435,5 +435,5 @@
       "sha256": "26efc067f87eed94c63c187df753f66fe17d34987ca13bc723ba650feaac7df8"
     }
   ],
-  "nativeDefinitionFiles": 165
+  "nativeDefinitionFiles": 199
 }
