@@ -2,9 +2,11 @@
 
 Editable asset source by **X_Bean_X** for Cities: Skylines II.
 
-[Paradox Mods listing](https://mods.paradoxplaza.com/mods/164636/Any) — published version **1.829.954**.
+[Paradox Mods listing](https://mods.paradoxplaza.com/mods/164636/Any) — published version **2.0.1**.
 
 Version 1.829.954 adds park recreation, visitor attraction, citywide and local effects, and sidewalk entrances.
+
+Version 2.0.1 updates the animated basin ripples and raises the perimeter paving to prevent terrain flicker. The native archive includes the three updated perimeter detail meshes.
 
 ## Contents
 
@@ -22,7 +24,7 @@ The playable asset remains available through Paradox Mods. This source publicati
 
 ## Provenance
 
-Current public package SHA-256: `000b36f485dabc3cb4a7cdad98bb521ff0a3f485a88ee0c46574d8bca2f4ac1b`. Both the public download and its inner package passed ZIP integrity checks. Source archives were checked after creation.
+Current public package SHA-256: `603d9631f7739599315ba597faa5e9494e3fb728a21c16d708c2fe5d9174b575`. Both the public download and its inner package passed ZIP integrity checks. Source archives were checked after creation.
 
 No additional reuse license is granted by this source publication.
 
